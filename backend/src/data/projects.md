@@ -71,33 +71,26 @@ Quando perguntarem pelos projetos principais, em destaque ou mais importantes, l
 - **Funcionalidades:** autenticação com Firebase; categorias de estudo (Livro de Mórmon, Doutrina e Convênios, Pérola de Grande Valor, Velho e Novo Testamento); geração automática de perguntas com 4 alternativas; feedback imediato; estatísticas e rankings por tema.
 - **Stack:** Next.js 14 (App Router), React 18, Tailwind CSS, Context API, Redux, Firebase Auth, Firestore, Google Gemini API, Zod.
 
-## 9. Quiz AI (quiz_agent)
-- **Repositório:** https://github.com/Tyago-santos/quiz_agent
-- **Demo:** https://quiz-agent-brown.vercel.app
-- **O que é:** aplicação full-stack que usa Google Gemini via LangGraph para classificar e responder perguntas escolares como um professor especialista. O usuário faz uma pergunta, a IA classifica a matéria (matemática, português, história ou geografia) e responde no papel de um professor da disciplina.
-- **Funcionalidades:** autenticação JWT (registro/login); agente inteligente que classifica em 4 matérias; proteção de rotas; histórico de perguntas e respostas persistido no PostgreSQL; tratamento amigável de erros (429 e 503).
-- **Stack:** Backend Python 3.12 com FastAPI, LangChain, LangGraph, Gemini 2.5-flash, SQLAlchemy e PostgreSQL; frontend Next.js 16 + React 19 + TypeScript + Tailwind 4 com Vitest/Testing Library; infra com Docker Compose e deploy na Render (Blueprint).
-
-## 10. Report City
+## 9. Report City
 - **Repositório:** https://github.com/Tyago-santos/report_city
 - **Backend:** https://github.com/Tyago-santos/report_city-backend
 - **O que é:** plataforma colaborativa para reportar e acompanhar problemas urbanos (buracos, iluminação quebrada, lixo, alagamentos, semáforos com defeito). Foi a atividade extensionista da faculdade.
 - **Funcionalidades:** criar reportes com foto, localização e descrição; feed de reportes da cidade; curtir, descurtir e comentar; seguir a resolução de um reporte; autenticação com validação de formulários.
 - **Stack:** Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, shadcn/ui, Radix UI, Lucide, React Hook Form, Zod; testes com Vitest e Testing Library; Docker e GitHub Actions (CI/CD).
 
-## 11. Dev Canil
+## 10. Dev Canil
 - **Repositório:** https://github.com/Tyago-santos/dev-canil
 - **O que é:** sistema web monolítico de gerenciamento e adoção de animais de estimação.
 - **Funcionalidades:** listagem de pets disponíveis para adoção; cadastro e autenticação de usuários; formulário de adoção; upload de imagens dos pets; busca de animais; área restrita para usuários autenticados.
 - **Stack:** Node.js, Express, TypeScript, MySQL (mysql2), Mustache, bcrypt, helmet, express-session, zod, multer.
 
-## 12. LMA — Acompanhamento de Pessoas (project_lma + lma-mobile)
+## 11. LMA — Acompanhamento de Pessoas (project_lma + lma-mobile)
 - **Repositórios:** https://github.com/Tyago-santos/project_lma (web) e https://github.com/Tyago-santos/lma-mobile (mobile)
 - **O que é:** sistema para relatar e acompanhar o progresso das pessoas atendidas pelos missionários da Igreja de Jesus Cristo dos Santos dos Últimos Dias.
 - **Funcionalidades:** visualizar evolução pessoal; acompanhar metas e planos; conferir desempenho semanal; organizar por unidade da igreja; monitorar o trabalho dos missionários em tempo real; app mobile (Expo) para inserir planos e metas durante visitas, sincronizando com a web.
 - **Stack:** Web: React + Vite, Styled-components, Redux Toolkit, React Router. Mobile: React Native com Expo, Redux Toolkit, React Router. Banco: Firebase.
 
-## 13. Portfólio pessoal (portfolio)
+## 12. Portfólio pessoal (portfolio)
 - **Repositório:** https://github.com/Tyago-santos/portfolio
 - **Demo:** https://portfolio-tiago-kjf4.onrender.com
 - **O que é:** site pessoal de página única escrito à mão em HTML, CSS e JavaScript — sem framework, sem build e sem CDN em runtime. Apresenta quem ele é, o que constrói e os projetos publicados com link ao vivo e repositório.
@@ -105,7 +98,7 @@ Quando perguntarem pelos projetos principais, em destaque ou mais importantes, l
 - **Movimento:** animações progressivas desligadas em prefers-reduced-motion, parallax, revelação por recorte, preloader da primeira visita — tudo em JS vanilla com requestAnimationFrame.
 - **Testes:** suíte de integridade, estrutura, conteúdo e movimento em Node.js puro (node --test), sem dependências.
 
-## 14. Tiago AI (este chat)
+## 13. Tiago AI (este chat)
 - **Repositório:** https://github.com/Tyago-santos/tiago-ai
 - **Chat:** https://tyago-santos.github.io/tiago-ai/
 - **O que é:** assistente virtual que responde sobre o perfil, projetos e experiência de Tiago Santos. Frontend em React + TypeScript + Tailwind publicado no GitHub Pages; backend em Node.js + Express com Gemini API hospedado na Render; base de conhecimento em arquivos Markdown.
