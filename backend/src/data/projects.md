@@ -1,10 +1,12 @@
 # Projetos de Tiago Santos
 
-Os cinco primeiros são os projetos principais do perfil do GitHub. Os demais complementam a base.
+**Projetos em destaque (os principais):** Gnosis IA, Polearn, Nexus CRM, Libras IA e Domino Vittas.
+Quando perguntarem pelos projetos principais, em destaque ou mais importantes, liste **apenas esses cinco**, com descrição e link do repositório, nessa ordem. Os projetos abaixo são complementares e só devem aparecer quando a pergunta for específica por eles.
 
 ---
 
 ## 1. Gnosis IA (ia_study)
+- **Destaque:** sim
 - **Repositório:** https://github.com/Tyago-santos/ia_study
 - **Demo:** https://ia-study-wheat.vercel.app
 - **O que é:** plataforma de estudos com Inteligência Artificial. O usuário envia o conteúdo que quer estudar e a IA gera materiais de estudo a partir dele (resumos, flashcards, quizzes e mapas mentais).
@@ -13,6 +15,7 @@ Os cinco primeiros são os projetos principais do perfil do GitHub. Os demais co
 - **Status:** em evolução.
 
 ## 2. Polearn
+- **Destaque:** sim
 - **Repositório:** https://github.com/Tyago-santos/polearn
 - **Demo:** https://polearn.onrender.com
 - **O que é:** plataforma de aprendizado de idiomas com questões geradas por Inteligência Artificial — inglês, mandarim, francês, alemão e outros.
@@ -20,6 +23,7 @@ Os cinco primeiros são os projetos principais do perfil do GitHub. Os demais co
 - **Stack:** React 19, TypeScript, Vite, TanStack Router, Tailwind CSS 4, Firebase, Zustand, Google Gemini API, React Hook Form, ESLint.
 
 ## 3. Nexus CRM
+- **Destaque:** sim
 - **Repositório:** https://github.com/Tyago-santos/nexus-crm
 - **O que é:** CRM multi-tenant com WhatsApp e agentes de IA para clientes, leads e vendas.
 - **Funcionalidades:** autenticação JWT com RBAC (owner, admin, manager, seller, support); clientes, leads e pipeline com 7 estágios; WhatsApp em 3 colunas (manual, copiloto e automático) com Meta Cloud API; assistente de IA para chat, resumo de conversa, qualificação de lead e sugestão de resposta; automações e follow-up via cron HTTP; relatórios e dashboard com funil; multi-tenant com RLS no Supabase e modo demonstração.
@@ -27,6 +31,7 @@ Os cinco primeiros são os projetos principais do perfil do GitHub. Os demais co
 - **Stack:** TypeScript, Fastify, React 19, Vite, Tailwind CSS 4, TanStack Query, Supabase (PostgreSQL + RLS), Google Gemini, Baileys / Meta WhatsApp Cloud API, Zod, Vitest.
 
 ## 4. Libras IA
+- **Destaque:** sim
 - **Repositórios:** https://github.com/Tyago-santos/libras-ai (app + API) e https://github.com/Tyago-santos/libras-ai-react (versão web)
 - **Demo:** https://libras-ai-react.vercel.app
 - **O que é:** tradutor de português para Libras com avatar 3D — fala, texto e sinais.
@@ -35,6 +40,7 @@ Os cinco primeiros são os projetos principais do perfil do GitHub. Os demais co
 - **Stack:** TypeScript, React Native, Expo, Fastify, Google Gemini (transcrição), VLibras (gov.br), Zod, styled-components, Vitest.
 
 ## 5. Domino Vittas
+- **Destaque:** sim
 - **Repositório:** https://github.com/Tyago-santos/domino
 - **Demo:** https://domino-self-rho.vercel.app
 - **O que é:** dashboard de dominó com mesa jogável, estatísticas, ranking e duplas em tempo real.
