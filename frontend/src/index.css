@@ -148,6 +148,15 @@ body {
   margin: 0.2rem 0;
 }
 
+.chat-md li > ul,
+.chat-md li > ol {
+  margin: 0.25rem 0;
+}
+
+.chat-md li > ul {
+  list-style: circle;
+}
+
 .chat-md li > p {
   margin: 0.2rem 0;
 }
