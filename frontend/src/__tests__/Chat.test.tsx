@@ -71,7 +71,8 @@ describe('Tiago AI — chat', () => {
     await user.click(screen.getByRole('button', { name: /enviar/i }));
 
     expect(await screen.findByText(/Resposta padrão de teste\./)).toBeTruthy();
-    expect(screen.getByText('Quem é você?')).toBeTruthy();
+    // a mesma pergunta também aparece como título da conversa na barra lateral
+    expect(within(screen.getByRole('main')).getByText('Quem é você?')).toBeTruthy();
   });
 
   it('mostra estado de carregamento enquanto espera a IA', async () => {
@@ -148,7 +149,7 @@ describe('Tiago AI — chat', () => {
     const input = screen.getByPlaceholderText(/sua pergunta/i) as HTMLTextAreaElement;
 
     await user.type(input, 'oi{enter}');
-    expect(await screen.findByText('oi')).toBeTruthy();
+    expect(await within(screen.getByRole('main')).findByText('oi')).toBeTruthy();
     expect(input.value).toBe('');
 
     await user.type(input, 'linha um{shift>}{enter}{/shift}linha dois');

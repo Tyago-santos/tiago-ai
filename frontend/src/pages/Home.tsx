@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { TiagoAiCard } from '../components/TiagoAiCard';
 import { FloatingChat } from '../components/FloatingChat';
+import { FeaturedProjects } from '../components/FeaturedProjects';
 
 const TYPING_BANNER =
   'https://readme-typing-svg.herokuapp.com/?color=00ff00&size=28&center=true&vCenter=true&width=600&lines=Olá+👋,+eu+sou+Tiago+Santos;Desenvolvedor+Full+Stack+e+IA;Pergunte+ao+Tiago+AI+sobre+meus+projetos🚀';
@@ -136,6 +137,8 @@ export default function Home() {
             <TiagoAiCard />
           </div>
         </section>
+
+        <FeaturedProjects />
       </main>
 
       <footer className="border-t border-line px-4 py-6 text-center text-xs text-muted">

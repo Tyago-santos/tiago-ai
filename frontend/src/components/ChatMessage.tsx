@@ -22,28 +22,44 @@ function ExternalLink({
   );
 }
 
+const AVATAR = 'https://avatars.githubusercontent.com/u/222115985?v=4';
+
+/**
+ * Mensagem no híbrido ChatGPT + GitHub:
+ * pergunta em balão à direita, resposta em bloco com avatar e Markdown estilo GitHub.
+ */
 export function ChatMessage({ message }: { message: Message }) {
   const isUser = message.role === 'user';
 
+  if (isUser) {
+    return (
+      <div className="flex justify-end">
+        <div className="max-w-[85%] whitespace-pre-wrap break-words rounded-3xl rounded-br-md border border-line bg-subtle px-4 py-2.5 text-sm leading-relaxed text-heading">
+          {message.content}
+        </div>
+      </div>
+    );
+  }
+
   return (
-    <div className={`flex ${isUser ? 'justify-end' : 'justify-start'}`}>
-      <div
-        className={`max-w-[85%] rounded-2xl px-4 py-2.5 text-sm leading-relaxed ${
-          isUser
-            ? 'whitespace-pre-wrap border border-accent-green/40 bg-accent-green/15 text-heading'
-            : 'border border-line bg-subtle text-heading'
-        }`}
-      >
-        {!isUser && <span className="mb-1 block text-xs font-semibold text-accent-blue">Tiago AI</span>}
-        {isUser ? (
-          message.content
-        ) : (
-          <div className="chat-md prose prose-invert prose-sm max-w-none break-words">
-            <ReactMarkdown remarkPlugins={[remarkGfm]} components={{ a: ExternalLink }}>
-              {message.content}
-            </ReactMarkdown>
-          </div>
-        )}
+    <div className="flex gap-3">
+      <img
+        src={AVATAR}
+        alt=""
+        className="mt-0.5 h-7 w-7 shrink-0 rounded-full border border-line bg-surface"
+      />
+      <div className="min-w-0 flex-1">
+        <div className="mb-1.5 flex items-center gap-2">
+          <span className="text-sm font-semibold text-heading">Tiago AI</span>
+          <span className="rounded-full border border-line px-1.5 py-px text-[10px] font-medium uppercase tracking-wide text-muted">
+            IA
+          </span>
+        </div>
+        <div className="chat-md text-sm leading-relaxed text-[#c9d1d9] break-words">
+          <ReactMarkdown remarkPlugins={[remarkGfm]} components={{ a: ExternalLink }}>
+            {message.content}
+          </ReactMarkdown>
+        </div>
       </div>
     </div>
   );

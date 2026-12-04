@@ -2,15 +2,21 @@
 @plugin "@tailwindcss/typography";
 
 @theme {
+  /* Paleta GitHub (dark) */
   --color-canvas: #0d1117;
+  --color-canvas-inset: #010409;
   --color-surface: #161b22;
   --color-subtle: #21262d;
   --color-line: #30363d;
   --color-muted: #8b949e;
   --color-heading: #e6edf3;
+  --color-fg: #c9d1d9;
   --color-accent-blue: #58a6ff;
   --color-accent-green: #3fb950;
+  --color-btn: #238636;
+  --color-btn-hover: #2ea043;
   --color-neon: #00ff00;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 }
 
 html,
@@ -24,6 +30,27 @@ body {
   background-color: var(--color-canvas);
   color: var(--color-heading);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Barras de rolagem discretas, no estilo GitHub */
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #30363d transparent;
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.scroll-thin::-webkit-scrollbar-thumb {
+  background-color: #30363d;
+  border-radius: 999px;
+}
+
+.scroll-thin::-webkit-scrollbar-track {
+  background: transparent;
 }
 
 /* Botão flutuante do chat */
@@ -41,35 +68,160 @@ body {
   }
 }
 
-/* Markdown das respostas do chat — visual GitHub */
+/* Markdown das respostas — visual GitHub (PR/README) */
+.chat-md {
+  font-size: 0.875rem;
+  line-height: 1.65;
+  word-break: break-word;
+}
+
+.chat-md > *:first-child {
+  margin-top: 0;
+}
+
+.chat-md > *:last-child {
+  margin-bottom: 0;
+}
+
+.chat-md p,
+.chat-md ul,
+.chat-md ol,
+.chat-md blockquote,
+.chat-md pre,
+.chat-md table {
+  margin: 0.6rem 0;
+}
+
+.chat-md h1,
+.chat-md h2,
+.chat-md h3,
+.chat-md h4 {
+  margin: 1.2rem 0 0.6rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-heading);
+}
+
+.chat-md h1 {
+  font-size: 1.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.chat-md h2 {
+  font-size: 1.25rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.chat-md h3 {
+  font-size: 1.05rem;
+}
+
+.chat-md h4 {
+  font-size: 0.95rem;
+}
+
 .chat-md a {
   color: var(--color-accent-blue);
   text-decoration: none;
-  word-break: break-word;
 }
 
 .chat-md a:hover {
   text-decoration: underline;
 }
 
-.chat-md p,
 .chat-md ul,
 .chat-md ol {
-  margin: 0.4rem 0;
+  padding-left: 1.4rem;
+}
+
+.chat-md ul {
+  list-style: disc;
+}
+
+.chat-md ol {
+  list-style: decimal;
 }
 
 .chat-md li {
-  margin: 0.15rem 0;
+  margin: 0.2rem 0;
 }
 
-.chat-md p:first-child,
-.chat-md ul:first-child,
-.chat-md ol:first-child {
-  margin-top: 0;
+.chat-md li > p {
+  margin: 0.2rem 0;
 }
 
-.chat-md p:last-child,
-.chat-md ul:last-child,
-.chat-md ol:last-child {
-  margin-bottom: 0;
+.chat-md strong {
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.chat-md code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background-color: rgba(110, 118, 129, 0.4);
+  border-radius: 6px;
+  padding: 0.15em 0.4em;
+}
+
+.chat-md pre {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+}
+
+.chat-md pre code {
+  background: transparent;
+  padding: 0;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--color-fg);
+}
+
+.chat-md blockquote {
+  border-left: 3px solid var(--color-line);
+  padding: 0.1rem 0 0.1rem 0.9rem;
+  color: var(--color-muted);
+}
+
+.chat-md hr {
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  margin: 1.2rem 0;
+}
+
+.chat-md table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.chat-md th,
+.chat-md td {
+  border: 1px solid var(--color-line);
+  padding: 0.45rem 0.75rem;
+  text-align: left;
+}
+
+.chat-md th {
+  background-color: var(--color-subtle);
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.chat-md img {
+  border-radius: 6px;
+  max-width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-btn,
+  .animate-bounce,
+  .animate-pulse {
+    animation: none !important;
+  }
 }
