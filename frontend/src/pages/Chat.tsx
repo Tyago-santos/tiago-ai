@@ -112,10 +112,6 @@ export default function Chat() {
           </nav>
 
           <div className="ml-auto flex items-center gap-3">
-            <span className="hidden items-center gap-1.5 text-xs text-muted sm:flex">
-              <span className="inline-block h-2 w-2 rounded-full bg-accent-green" aria-hidden="true" />
-              online
-            </span>
             <a
               href="https://github.com/Tyago-santos"
               target="_blank"
