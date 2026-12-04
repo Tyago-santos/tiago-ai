@@ -9,6 +9,15 @@
       content="Tiago AI — assistente virtual de Tiago Santos. Converse sobre projetos, tecnologias e experiência dele."
     />
     <title>Tiago AI — Meu Assistente Virtual</title>
+    <script>
+      // A raiz do site abre direto na rota do chat (#/chat).
+      (function () {
+        var hash = window.location.hash;
+        if (!hash || hash === '#' || hash === '#/') {
+          window.location.replace('#/chat');
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
