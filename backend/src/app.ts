@@ -31,7 +31,6 @@ const SUGGESTIONS = [
   'Quem é Tiago Santos?',
   'Quais projetos ele já desenvolveu?',
   'Quais tecnologias ele domina?',
-  'Quais projetos mobile ele desenvolveu com React Native e Expo?',
   'Qual a experiência dele com IA?',
   'Como entro em contato com ele?',
 ];
