@@ -11,7 +11,7 @@ Quando perguntarem pelos projetos principais, em destaque ou mais importantes, l
 - **Demo:** https://ia-study-wheat.vercel.app
 - **O que é:** plataforma de estudos com Inteligência Artificial. O usuário envia o conteúdo que quer estudar e a IA gera materiais de estudo a partir dele (resumos, flashcards, quizzes e mapas mentais).
 - **Funcionalidades:** geração de materiais de estudo por IA, aplicação web + aplicativo mobile, servidor MCP e geração de quizzes a partir do conteúdo enviado.
-- **Stack:** Node.js, PostgreSQL, React (web) e React Native com Expo (Expo Router, Audio, Document Picker, Notifications, Secure Store, Reanimated — app mobile), TypeScript, Prisma, Gemini, Docker, Vitest.
+- **Stack:** Node.js, PostgreSQL, React e React Native (aplicação web + mobile), TypeScript, Prisma, Gemini, Docker, Vitest.
 - **Status:** em evolução.
 
 ## 2. Polearn
