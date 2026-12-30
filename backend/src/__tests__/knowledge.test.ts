@@ -8,6 +8,8 @@ describe('base de conhecimento em Markdown', () => {
     expect(kb).toContain('Vittal Web');
     expect(kb.toLowerCase()).toContain('polearn');
     expect(kb.toLowerCase()).toContain('react');
+    expect(kb).toContain('React Native + Expo');
+    expect(kb).toContain('Expo Router');
     expect(kb).toContain('github.com/Tyago-santos');
   });
 

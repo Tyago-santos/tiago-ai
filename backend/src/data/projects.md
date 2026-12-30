@@ -37,7 +37,7 @@ Quando perguntarem pelos projetos principais, em destaque ou mais importantes, l
 - **O que é:** tradutor de português para Libras com avatar 3D — fala, texto e sinais.
 - **Funcionalidades:** app Android (Expo) que grava a fala em português, agrupa a fala em frases naturais, transcreve com IA, traduz para Libras pelo VLibras (gov.br) e reproduz a sinalização em um avatar; fila sequencial por sessão preservando a ordem da conversa; métricas de latência da sessão (mediana e p95); backend próprio com sessões, filas e proxy de vídeo.
 - **Arquitetura:** monorepo npm workspaces com `apps/api` (Fastify), `apps/mobile` (Expo) e `packages/contracts` (schemas Zod compartilhados).
-- **Stack:** TypeScript, React Native, Expo, Fastify, Google Gemini (transcrição), VLibras (gov.br), Zod, styled-components, Vitest.
+- **Stack:** TypeScript, React Native, Expo (Audio, Video, File System, Font, Linear Gradient, Status Bar), @expo/vector-icons, React Native SVG, React Native Safe Area Context, styled-components, Zustand, Fastify, Google Gemini (transcrição), VLibras (gov.br), Zod, Vitest.
 
 ## 5. Domino Vittas
 - **Destaque:** sim
@@ -88,7 +88,7 @@ Quando perguntarem pelos projetos principais, em destaque ou mais importantes, l
 - **Repositórios:** https://github.com/Tyago-santos/project_lma (web) e https://github.com/Tyago-santos/lma-mobile (mobile)
 - **O que é:** sistema para relatar e acompanhar o progresso das pessoas atendidas pelos missionários da Igreja de Jesus Cristo dos Santos dos Últimos Dias.
 - **Funcionalidades:** visualizar evolução pessoal; acompanhar metas e planos; conferir desempenho semanal; organizar por unidade da igreja; monitorar o trabalho dos missionários em tempo real; app mobile (Expo) para inserir planos e metas durante visitas, sincronizando com a web.
-- **Stack:** Web: React + Vite, Styled-components, Redux Toolkit, React Router. Mobile: React Native com Expo, Redux Toolkit, React Router. Banco: Firebase.
+- **Stack:** Web: React + Vite, Styled-components, Redux Toolkit, React Router. Mobile: React Native com Expo (Expo Router, Expo Blur, Expo Constants, Expo Linking, Expo Status Bar), styled-components, React Native Safe Area Context, React Native Screens, DateTimePicker, Swipe List View, Table Component. Banco: Firebase.
 
 ## 12. Portfólio pessoal (portfolio)
 - **Repositório:** https://github.com/Tyago-santos/portfolio
